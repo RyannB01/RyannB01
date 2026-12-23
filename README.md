@@ -1,27 +1,27 @@
 # Hi, I'm Ryann Binoy
 
-I'm studying Computer Science and Engineering (AI/ML) at Karunya in Coimbatore, India, graduating in 2028. I enjoy exploring new technologies, solving challenging problems and building software that turns ideas into practical solutions. My interests span artificial intelligence, machine learning, research and full-stack development, and I'm always open to exploring unfamiliar domains.
+I'm a Computer Science and Engineering student specializing in AI/ML at Karunya in Coimbatore, India. I graduate in 2028.
 
-## What I'm building
+I like projects that give me a reason to learn something unfamiliar. Sometimes I start with a tool I wish I had. Other times I start with a question and build an experiment to find out whether my intuition holds up.
 
-### [SpatialMind](https://github.com/RyannB01/SpatialMind)
+## A question I'm exploring
 
-Can a robot navigate a room I scanned with my phone? I built a pipeline that reconstructs the room with COLMAP, combines object and material predictions from multiple views, and exports robot missions to Gazebo. You can inspect the result in a Three.js viewer.
+When three AI agents agree on an answer, does that change which evidence they look for next? I'm interested in whether a group can become so confident in a wrong answer that it stops choosing the tests most likely to reveal its mistake.
 
-One scan taught me why I track texture and label coverage separately. Camera images textured 86.9% of the mesh faces, but the model assigned labels to only 37%. A room can look complete while much of it is still unclassified.
+## Selected projects
 
-### [News Retrieval and Conversational QA](https://github.com/RyannB01/News_Retrieval_and-_Question_Answering_System)
+| Project | What I built |
+| --- | --- |
+| [SpatialMind](https://github.com/RyannB01/SpatialMind) | A pipeline that turns a phone walkthrough into a 3D room you can inspect in a browser and use for robot simulations in Gazebo. |
+| [News Retrieval & QA](https://github.com/RyannB01/News_Retrieval_and-_Question_Answering_System) | A search tool that ranks articles with BM25 and extracts answers from the article you choose. |
+| [DeckCast](https://github.com/RyannB01/DeckCast) | A tool that turns lectures into PowerPoint slides and checks the claims on each slide against the transcript. |
+| [Study Together](https://github.com/RyannB01/study-together) | Live study rooms where students teach each other, organize questions by topic and review flashcards from the session. |
+| [StudyPlanner AI](https://github.com/RyannB01/study-helper) | A planner that fits syllabus topics into your available study hours and suggests resources for each session. |
 
-I split the task into two steps. BM25 ranks articles for a query, then a transformer extracts an answer from the article the reader chooses. This makes it easier to check whether a poor answer came from retrieval or from the reader model.
+## Something I learned from a room scan
 
-### Tools for studying
+In one SpatialMind scan, camera images covered **86.9%** of the mesh faces, yet the model could label only **37%** of them. The room looked nearly complete in the viewer. Checking what the model could actually identify told a different story. That's why I track those two measurements separately.
 
-- [StudyPlanner AI](https://github.com/RyannB01/study-helper) turns a syllabus and free time slots into a schedule with resources for each session.
-- [Study Together](https://github.com/RyannB01/study-together) lets students teach a live class, organize questions by topic and review flashcards generated from the transcript.
-- [DeckCast](https://github.com/RyannB01/DeckCast) turns a lecture into slides and checks claims against the transcript before export.
+## Tools I use
 
-## What I'm exploring
-
-I'm interested in how groups of AI agents choose what evidence to look at next, especially after they've agreed on an answer.
-
-I work mostly in **Python** for computer vision and NLP, **TypeScript and React** for interfaces, and **FastAPI, Node.js or Spring Boot** for backend services.
+I work mostly with Python, TypeScript and Java. Recent projects have taken me from running models with Hugging Face Transformers to building APIs with FastAPI, Node.js and Spring Boot, and interfaces with React, Next.js and Three.js.
