@@ -1,6 +1,6 @@
 # Hi, I'm Ryann Binoy
 
-I'm studying Computer Science and Engineering (AI/ML) at Karunya in Coimbatore, India, graduating in 2028. I build tools that help people explore a space, search a collection of articles or study together.
+I'm studying Computer Science and Engineering (AI/ML) at Karunya in Coimbatore, India, graduating in 2028. I enjoy exploring new technologies, solving challenging problems and building software that turns ideas into practical solutions. My interests span artificial intelligence, machine learning, research and full-stack development, and I'm always open to exploring unfamiliar domains.
 
 ## What I'm building
 
